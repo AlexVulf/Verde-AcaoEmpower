@@ -1,0 +1,193 @@
+* {
+  margin: 0; // Remove o espaçamento externo padrão dos navegadores
+  padding: 0; // Remove preenchimento padrão
+  box-sizing: border-box; // Inclui padding e borda no cálculo do tamanho
+}
+
+header {
+  background-color: #66bb6a;
+  height: 10vh;
+  color: #ffffff;
+  //padding-left: 50px; Padding move internamente, movendo da esquerda para a direita
+  //padding-top: 25px; movendo internamente de cima para baixo
+  //padding-bottom: 20px; movendo internamente de baixo para cima (comentar o padding top)
+  //padding-right: 50px; Move internamente da direita para a esquerda
+
+  // margin: 30px; Mostrar que a margin move toda a caixa, movendo os 4 lados (cima, direita, baixo, esquerda)
+  // margin-top: 20px; // top - em cima
+  // margin-left: 30px; // left - esquerda
+  // margin-right: 50px; // right - direita
+  // margin-bottom: 20px; // bottom -  embaixo
+
+  h2 {
+    display: block; //Ocupa toda a linha
+    display: inline; //Ocupa somente o tamanho necessário
+    display: inline-block; // Deixa na mesma linha,e permite o controle de largura e altura
+    width: 40%;
+    padding-left: 160px;
+    margin-top: 18px;
+    font-family: "Sansita Swashed", sans-serif;
+    font-size: 3.125rem;
+  }
+
+  /* O nav também é block por padrão, então muda o comportamento */
+
+  nav {
+    display: block; //Ocupa toda a linha
+    display: inline; //Ocupa somente o tamanho necessário
+    width: 40%; //Com o inline, ele não aceita tamanhos.
+    display: inline-block; // Deixa namesma linha,e permite o controle de largura e altura
+    text-align: end;
+    font-family: "Sansita Swashed", sans-serif;
+    font-size: 1.5rem;
+
+    a {
+      margin-left: 40px; // espaço entre os links
+      color: #ffffff;
+      text-decoration: none; //Tira a estilização padrão da tag A
+    }
+  }
+}
+
+.background {
+  height: 60vh;
+  background-image: url("./assets/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 180px;
+
+  h1 {
+    font-size: 5rem;
+    margin-bottom: 20px;
+    font-family: "Sansita Swashed", sans-serif;
+  }
+
+  p {
+    font-size: 2rem;
+    width: 80%;
+    margin-bottom: 20px;
+    margin-left: 100px;
+  }
+
+  button {
+    background-color: #66bb6a;
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+  }
+}
+
+.cards {
+  background-color: #f1f8e9;
+  text-align: center;
+  padding: 40px;
+}
+
+.card {
+  width: 20vw;
+  height: 50vh;
+  background-color: #ffffff;
+  border-radius: 20px;
+  display: inline-block;
+  margin: 20px;
+  box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.35);
+  transition: box-shadow 0.3s ease, transform 0.3s ease; 
+
+  img {
+    width: 100%;
+    height: 49%;
+    border-radius: 20px 20px 0px 0px;
+  }
+
+  h3 {
+    margin-top: 20px;
+    font-size: 1.75rem;
+  }
+
+  p {
+    margin-top: 20px;
+  }
+
+  button {
+    margin-top: 30px;
+    padding: 10px;
+    background-color: #66bb6a;
+    color: #ffffff;
+    border: none;
+    font-size: 1.25rem;
+    border-radius: 20px;
+  }
+}
+
+.formulario {
+  background-color: #e8f5e9;
+  text-align: center;
+  padding: 40px;
+
+  h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: "Sansita Swashed", sans-serif;
+  }
+
+  p {
+    font-size: 1.25rem;
+    width: 60%;
+    margin: 0 auto 40px auto;
+  }
+
+  .inputs {
+    display: block;
+    margin: 0 auto;
+    width: 320px;
+
+    label {
+      display: block;
+      font-size: 1.1rem;
+      margin-bottom: 5px;
+      text-align: left;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      font-size: 1rem;
+      margin-bottom: 20px;
+      box-sizing: border-box;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #66bb6a;
+      color: #ffffff;
+      border: none;
+      font-size: 1.25rem;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+
+      &:hover {
+        background-color: #57a05c;
+      }
+    }
+  }
+}
+footer {
+  background-color: #66bb6a;
+  height: 10vh;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  p {
+    font-size: 1.2rem;
+  }
+}
